@@ -1,9 +1,9 @@
 <details><summary>
 
-[does this work?](https://hello.ca)
+hi
 
 </summary>
 
-hi
+[does this work?](https://hello.ca)
 
 </details>
