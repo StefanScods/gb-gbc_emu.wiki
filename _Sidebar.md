@@ -1,4 +1,7 @@
-<ul>
-<li> ahhh </li>
-<li> <ul> <li> ahhh </li> </ul> </li>
-</ul>
+<details><summary>September 14th</summary>
+[hi](https://hello.ca)
+</details>
+
+<details><summary>September 14th</summary>
+[hi](https://hello.ca)
+</details>
