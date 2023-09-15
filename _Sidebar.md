@@ -1,11 +1,9 @@
-<details><summary>September 14th</summary>
+<details><summary>
 
-[hi](https://github.com/StefanScods/gb-gbc_emu/wiki)
+[does this work?](https://hello.ca)
 
-</details>
+</summary>
 
-<details><summary>September 14th</summary>
-
-[hi](https://github.com/StefanScods/gb-gbc_emu/wiki)
+hi
 
 </details>
